@@ -6,13 +6,16 @@
 
 | 目录 | 内容 |
 | --- | --- |
-| `PFC/` | PFC 拓扑工程：图腾柱、有桥 Boost、UCC28180 400W 等 |
-| `LLC/` | 30V/35A 半桥 LLC 工程：原理图 / PCB、磁性元件参数、Mathcad 计算书、Simulink 仿真、STM32 代码 |
+| `PFC/` | PFC 拓扑工程：图腾柱、有桥 Boost、UCC28180 400W（4 套） |
+| `LLC/` | 30V/35A 半桥 LLC：原理图 / PCB、磁性元件参数、Mathcad 计算书、Simulink 仿真、`STM32/` 控制代码 |
 | `BUCKBOOST/` | 300W 四开关 Buck-Boost：源码、PCB、Matlab 与开发板资料 |
 | `DCAC/` | 三相逆变：控制代码与硬件资料 |
 | `Code snippet/` | 通用代码片段 |
 
-源码归档、PCB 工程、演示视频等大文件超出仓库单文件限制，存放在 **Releases** 中，各目录的 README 里有对应下载链接（分卷需全部下载后解压第一个分卷）。
+所有工程文件都放在对应模块目录内，不再依赖外部下载链接。为避免单文件体积过大，较大的工程用 **5 MB 分卷 RAR** 存放：把同一工程的全部分卷下载到同一文件夹，解压第一个分卷即可还原完整目录（缺卷会直接报错）。
+
+LLC 的 34 MB 演示视频存放在 Releases：
+https://github.com/GFY-Crypto/Digital-Power-Supply/releases/download/llc-demo-video/LLC-demo-video.mp4
 
 ## 许可 License
 
